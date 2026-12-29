@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in — Velora Motors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="login-page">
+    <main class="login-shell">
+      <section class="login-visual">
+        <a class="brand login-brand" href="index.html" aria-label="Back to Velora home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 40 40" aria-hidden="true">
+              <path d="M20 4 34 12v16L20 36 6 28V12L20 4Z" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="m11.5 24 8.5-12 8.5 12M16 24l4-6 4 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span>VELORA</span>
+        </a>
+        <div class="login-visual-copy">
+          <p class="eyebrow"><span></span> MEMBER ACCESS</p>
+          <h1>Your Velora<br /><em>experience.</em></h1>
+        </div>
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=88" alt="Velora vehicle on an open road" />
+      </section>
+
+      <section class="login-panel">
+        <a class="back-link" href="index.html">← Back to models</a>
+        <div class="login-form-wrap">
+          <p class="eyebrow"><span></span> WELCOME BACK</p>
+          <h2>Log in to <em>Velora</em></h2>
+          <p class="login-intro">Manage reservations, configure vehicles, and follow your delivery.</p>
+          <form id="loginForm">
+            <label>Full name<input type="text" name="name" placeholder="Enter your full name" required /></label>
+            <label>Email address<input type="email" name="email" placeholder="you@example.com" required /></label>
+            <label>Phone number<input type="tel" name="phone" placeholder="+1 555 000 0000" required /></label>
+            <label>Password
+              <span class="password-row">
+                <input id="passwordInput" type="password" name="password" placeholder="Enter your password" required minlength="6" />
+                <button id="togglePassword" type="button" aria-label="Show password">Show</button>
+              </span>
+            </label>
+            <div class="form-options">
+              <label class="remember-label"><input type="checkbox" name="remember" /> <span>Remember me</span></label>
+              <a href="#">Forgot password?</a>
+            </div>
+            <button class="primary-button login-submit" type="submit">Log in <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button>
+          </form>
+          <p class="signup-copy">New to Velora? <a href="#">Create an account</a></p>
+        </div>
+      </section>
+    </main>
+    <script src="login.js"></script>
+  </body>
+</html>

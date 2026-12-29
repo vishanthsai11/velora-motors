@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velora Motors — Pre-book your next drive</title>
+    <meta
+      name="description"
+      content="Explore and pre-book premium automobiles with Velora Motors."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Velora Motors home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M20 4 34 12v16L20 36 6 28V12L20 4Z" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="m11.5 24 8.5-12 8.5 12M16 24l4-6 4 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>VELORA</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="active" href="#discover">Discover</a>
+        <a href="#models">Models</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        </button>
+        <button class="profile-link" id="profileButton" type="button" aria-label="Open profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.2"></circle>
+            <path d="M5.5 19c.7-3.4 3-5.2 6.5-5.2s5.8 1.8 6.5 5.2"></path>
+          </svg>
+        </button>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="discover">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 2026 COLLECTION</p>
+          <h1>Meet the future<br />of <em>motion.</em></h1>
+          <p class="hero-description">
+            Pre-book your dream automobile before it arrives at the showroom.
+            Exceptional cars, reserved for exceptional journeys.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#models">
+              Explore models
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+            </a>
+            <button class="text-button" type="button" id="watchFilm">
+              <span class="play-icon">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 6 6 4-6 4V6Z"/></svg>
+              </span>
+              Watch brand film
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-glow"></div>
+          <img
+            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=88"
+            alt="Silver sports car driving on a scenic road"
+          />
+          <div class="availability-card">
+            <div class="availability-copy">
+              <span>New arrival</span>
+              <strong>Limited allocation</strong>
+            </div>
+            <div class="availability-count"><span id="countdown">07</span><small>days left</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="models-section" id="models">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> AVAILABLE FOR PRE-BOOKING</p>
+            <h2>Choose your <em>drive.</em></h2>
+          </div>
+          <div class="category-tabs" role="tablist" aria-label="Vehicle categories">
+            <button class="active" type="button" data-category="all">All models</button>
+            <button type="button" data-category="electric">Electric</button>
+            <button type="button" data-category="sport">Sport</button>
+            <button type="button" data-category="suv">SUV</button>
+            <button type="button" data-category="limited">Limited</button>
+          </div>
+        </div>
+
+        <div class="model-grid">
+          <article class="model-card featured" data-category="electric sport">
+            <div class="model-image">
+              <span class="model-tag">Most reserved</span>
+              <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85" alt="Velora V7 GT sports sedan" />
+            </div>
+            <div class="model-info">
+              <div>
+                <p>Electric Grand Tourer</p>
+                <h3>Velora V7 GT</h3>
+              </div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Velora V7 GT" data-model="Velora V7 GT" data-price="$89,900">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>3.2s</strong><span>0–60 mph</span></div>
+              <div><strong>410 mi</strong><span>Range</span></div>
+              <div><strong>AWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="suv electric">
+            <div class="model-image">
+              <span class="model-tag">New</span>
+              <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=85" alt="Velora X5 electric SUV" />
+            </div>
+            <div class="model-info">
+              <div>
+                <p>Electric SUV</p>
+                <h3>Velora X5</h3>
+              </div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Velora X5" data-model="Velora X5" data-price="$74,500">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>4.1s</strong><span>0–60 mph</span></div>
+              <div><strong>380 mi</strong><span>Range</span></div>
+              <div><strong>AWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="sport">
+            <div class="model-image">
+              <span class="model-tag">Limited</span>
+              <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=900&q=85" alt="Velora R8 performance coupe" />
+            </div>
+            <div class="model-info">
+              <div>
+                <p>Performance Coupe</p>
+                <h3>Velora R8</h3>
+              </div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Velora R8" data-model="Velora R8" data-price="$128,000">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>2.8s</strong><span>0–60 mph</span></div>
+              <div><strong>205 mph</strong><span>Top speed</span></div>
+              <div><strong>RWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="electric">
+            <div class="model-image">
+              <span class="model-tag">New</span>
+              <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=85" alt="Velora S4 electric sedan" />
+            </div>
+            <div class="model-info">
+              <div><p>Electric Sedan</p><h3>Velora S4</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Velora S4" data-model="Velora S4" data-price="$62,400">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>3.8s</strong><span>0–60 mph</span></div>
+              <div><strong>360 mi</strong><span>Range</span></div>
+              <div><strong>AWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="electric">
+            <div class="model-image">
+              <span class="model-tag">Fast charging</span>
+              <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=900&q=85" alt="Velora E9 electric crossover" />
+            </div>
+            <div class="model-info">
+              <div><p>Electric Crossover</p><h3>Velora E9</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Velora E9" data-model="Velora E9" data-price="$69,800">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>4.4s</strong><span>0–60 mph</span></div>
+              <div><strong>390 mi</strong><span>Range</span></div>
+              <div><strong>AWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="electric sport limited">
+            <div class="model-image">
+              <span class="model-tag">Limited edition</span>
+              <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=900&q=85" alt="Velora V7 Noir limited edition" />
+            </div>
+            <div class="model-info">
+              <div><p>1 of 50 · Electric GT</p><h3>V7 GT Noir</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve V7 GT Noir" data-model="V7 GT Noir" data-price="$145,900">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>2.9s</strong><span>0–60 mph</span></div>
+              <div><strong>425 mi</strong><span>Range</span></div>
+              <div><strong>Carbon</strong><span>Package</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="sport">
+            <div class="model-image">
+              <span class="model-tag">Track inspired</span>
+              <img src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=900&q=85" alt="Velora R6 performance coupe" />
+            </div>
+            <div class="model-info">
+              <div><p>Performance Coupe</p><h3>Velora R6</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Velora R6" data-model="Velora R6" data-price="$96,500">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>3.5s</strong><span>0–60 mph</span></div>
+              <div><strong>190 mph</strong><span>Top speed</span></div>
+              <div><strong>RWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="sport limited">
+            <div class="model-image">
+              <span class="model-tag">Limited edition</span>
+              <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=900&q=85" alt="Velora R8 Monza limited edition" />
+            </div>
+            <div class="model-info">
+              <div><p>1 of 75 · Track Edition</p><h3>R8 Monza</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve R8 Monza" data-model="R8 Monza" data-price="$188,000">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>2.5s</strong><span>0–60 mph</span></div>
+              <div><strong>215 mph</strong><span>Top speed</span></div>
+              <div><strong>AWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="sport">
+            <div class="model-image">
+              <span class="model-tag">Roadster</span>
+              <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=900&q=85" alt="Velora RS Roadster" />
+            </div>
+            <div class="model-info">
+              <div><p>Open Top Sport</p><h3>Velora RS</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Velora RS" data-model="Velora RS" data-price="$112,900">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>3.1s</strong><span>0–60 mph</span></div>
+              <div><strong>198 mph</strong><span>Top speed</span></div>
+              <div><strong>RWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="suv">
+            <div class="model-image">
+              <span class="model-tag">New</span>
+              <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85" alt="Velora X3 luxury SUV" />
+            </div>
+            <div class="model-info">
+              <div><p>Luxury SUV</p><h3>Velora X3</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Velora X3" data-model="Velora X3" data-price="$58,700">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>5.6s</strong><span>0–60 mph</span></div>
+              <div><strong>7 seats</strong><span>Capacity</span></div>
+              <div><strong>AWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="suv">
+            <div class="model-image">
+              <span class="model-tag">Adventure</span>
+              <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=85" alt="Velora Trail X7 SUV" />
+            </div>
+            <div class="model-info">
+              <div><p>Adventure SUV</p><h3>Trail X7</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve Trail X7" data-model="Trail X7" data-price="$82,600">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>4.8s</strong><span>0–60 mph</span></div>
+              <div><strong>3,500 lb</strong><span>Towing</span></div>
+              <div><strong>4WD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+
+          <article class="model-card" data-category="suv limited">
+            <div class="model-image">
+              <span class="model-tag">Limited edition</span>
+              <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85" alt="Velora X5 Atelier limited edition" />
+            </div>
+            <div class="model-info">
+              <div><p>1 of 100 · Atelier SUV</p><h3>X5 Atelier</h3></div>
+              <button class="round-button reserve-button" type="button" aria-label="Reserve X5 Atelier" data-model="X5 Atelier" data-price="$119,400">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="model-specs">
+              <div><strong>3.9s</strong><span>0–60 mph</span></div>
+              <div><strong>360 mi</strong><span>Range</span></div>
+              <div><strong>AWD</strong><span>Drivetrain</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <p class="eyebrow"><span></span> SIMPLE &amp; SECURE</p>
+        <h2>Three steps. One <em>extraordinary</em> car.</h2>
+        <div class="steps">
+          <div class="step"><span>01</span><div><h3>Choose your model</h3><p>Find the vehicle that matches your life and style.</p></div></div>
+          <div class="step"><span>02</span><div><h3>Reserve your place</h3><p>Complete a secure pre-booking with a refundable deposit.</p></div></div>
+          <div class="step"><span>03</span><div><h3>We handle the rest</h3><p>Track delivery and prepare for your private handover.</p></div></div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="booking-modal" id="bookingModal">
+      <button class="modal-close" type="button" aria-label="Close booking form">&times;</button>
+      <div class="modal-content">
+        <div id="bookingDetails">
+          <div class="booking-vehicle">
+            <img id="modalImage" src="" alt="" />
+            <div class="booking-vehicle-overlay">
+              <span id="modalCategory">Vehicle</span>
+              <strong id="modalModelImageName">Model</strong>
+            </div>
+          </div>
+          <div class="booking-panel">
+            <p class="eyebrow"><span></span> PRE-BOOKING REQUEST</p>
+            <h2>Reserve <em id="modalModel">your model</em></h2>
+            <p class="modal-price">Starting from <strong id="modalPrice">$0</strong></p>
+            <div class="booking-specs" id="modalSpecs"></div>
+            <form id="bookingForm">
+              <label>Full name<input type="text" name="name" placeholder="Enter your name" required /></label>
+              <label>Email address<input type="email" name="email" placeholder="you@example.com" required /></label>
+              <label>Phone number<input type="tel" name="phone" placeholder="+1 555 000 0000" required /></label>
+              <button class="primary-button form-submit" type="submit">Complete reservation <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button>
+            </form>
+          </div>
+        </div>
+        <div class="booking-success" id="bookingSuccess" hidden>
+          <div class="success-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>
+          </div>
+          <p class="eyebrow"><span></span> RESERVATION CONFIRMED</p>
+          <h2><em id="successModel">Your vehicle</em><br />is reserved.</h2>
+          <p>Your place is saved. A Velora concierge will contact you shortly to confirm delivery details.</p>
+          <button class="primary-button success-close" type="button">Done</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="confirmation-modal" id="confirmationModal">
+      <button class="confirmation-close" type="button" aria-label="Close confirmation">&times;</button>
+      <div class="confirmation-content">
+        <div class="confirmation-check">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>
+        </div>
+        <p class="eyebrow"><span></span> RESERVATION CONFIRMED</p>
+        <h2><em id="confirmationModel">Your vehicle</em><br />is reserved.</h2>
+        <p>A Velora concierge will contact you shortly to confirm your delivery details.</p>
+        <button class="primary-button confirmation-done" type="button">Done</button>
+      </div>
+    </dialog>
+
+    <dialog class="profile-modal" id="profileModal">
+      <button class="profile-close" type="button" aria-label="Close profile">&times;</button>
+      <div class="profile-content">
+        <div class="profile-heading">
+          <div class="profile-avatar" id="profileAvatar">VS</div>
+          <div>
+            <p class="eyebrow"><span></span> YOUR PROFILE</p>
+            <h2 id="profileTitle">Velora Member</h2>
+          </div>
+        </div>
+        <form id="profileForm">
+          <label>Full name<input type="text" name="name" placeholder="Enter your full name" required /></label>
+          <label>Email address<input type="email" name="email" placeholder="you@example.com" required /></label>
+          <label>Phone number<input type="tel" name="phone" placeholder="+1 555 000 0000" required /></label>
+          <div class="profile-actions">
+            <button class="profile-edit" id="profileEdit" type="button">Edit profile</button>
+            <button class="primary-button profile-save" type="submit" hidden>Save changes</button>
+          </div>
+        </form>
+        <div class="reserved-vehicles">
+          <div class="reserved-heading">
+            <p>Reserved vehicles</p>
+            <span id="reservedCount">0</span>
+          </div>
+          <div id="reservedVehicleList" class="reserved-vehicle-list"></div>
+        </div>
+        <a class="profile-login-link" href="login.html">Open account login</a>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
